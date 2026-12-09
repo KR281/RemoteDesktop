@@ -1,0 +1,11 @@
+{
+  "name": "remote-desktop",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-asio",
+    "boost-system",
+    "sdl3",
+    "libwebp",
+    "openssl"
+  ]
+}

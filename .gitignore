@@ -1,0 +1,24 @@
+# CMake build directory
+build/
+
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.lib
+*.a
+*.so
+*.dylib
+# vs code
+.vscode/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Private assets
+notes.txt
+todo.txt
