@@ -48,6 +48,12 @@ The application currently consists of two separate executables:
 Server.exe - Runs on the computer that will be controlled
 Client.exe - Runs on the computer doing the controlling
 
+To install run these commands:
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_TOOLCHAIN_FILE="PATH TO/vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows
+
+cmake --build build --config Release
+
+
 **Network configuration:**
 
 Before running the application open:
